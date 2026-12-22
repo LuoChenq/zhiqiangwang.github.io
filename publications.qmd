@@ -82,6 +82,17 @@ editor: visual
 
 -   Chenbin Mao, **Zhiqiang Wang**, Ye Yin, Zhe Zhang\*. From Cargo to Coverage: How Export Growth Lifts Insurance Premium Income. *The World Economy*, 2026: 1–20. [Link](https://doi.org/10.1111/twec.70187)
 
+    ::: {style="margin-top:-0.2em;"}
+    :::
+
+    <details>
+
+    <summary>Abstract</summary>
+
+    This paper examines whether and how export expansion fosters the development of the insurance market, an important component of the financial system that supports risk management and economic growth. Leveraging China's post-WTO accession period (2000–2010), we exploit exogenous variation from tariff reductions imposed and city-level export structures to construct a shift-share instrumental variable. Our estimates show that a US\$1000 increase in exports per worker raises insurance premium income per worker by US\$25.9, indicating that export growth accounts for 15.6% of the premium increase during this decade. Mechanism analyses reveal two reinforcing channels. On the demand side, export growth improves local economic conditions—raising employment, wages and industrial output—which strengthens households' ability to purchase insurance, whereas other risk-related channels play only a minor role. On the supply side, the insurance sector responds to this rising demand through increases in the number of practitioners and firms, expanding its capacity to serve the growing market, whereas insurer efficiency remains largely unchanged. Overall, the findings provide causal evidence that export expansion can stimulate financial market development by improving household economic conditions and inducing the expansion of financial services.
+
+    </details>
+
 ## Working papers
 
 -   Environmental Gains, Economic Costs, and Policy Design: Evidence from Four Decades (Xianling Long\*, **Zhiqiang Wang**, Castiel Chen Zhuang\*). *PNAS Nexus*, **Under Review**.
