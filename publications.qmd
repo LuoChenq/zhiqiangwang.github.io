@@ -4,11 +4,13 @@ editor: visual
 format:
   html:
     grid:
-      body-width: 1250px
+      body-width: 1300px
       margin-width: 200px
     include-in-header:
       text: |
         <style>
+          #publications a { white-space: nowrap; }
+          #publications li > p, #working-papers li { text-wrap: pretty; }
           #publications details { max-width: 95ch; }
         </style>
 ---
