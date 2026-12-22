@@ -3,6 +3,9 @@ project:
   output-dir: docs
   resources:
     - CV.pdf
+  render:
+    - "*.qmd"
+    - "!project.qmd"
   
 
 website:
@@ -29,8 +32,6 @@ website:
         href: background.qmd
       - text: "Research"
         href: publications.qmd
-      - text: "Projects"
-        href: project.qmd 
       - text: "CV"
         href: CV.pdf
 
