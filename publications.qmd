@@ -1,6 +1,16 @@
 ---
 title: "Research"
 editor: visual
+format:
+  html:
+    grid:
+      body-width: 1250px
+      margin-width: 200px
+    include-in-header:
+      text: |
+        <style>
+          #publications details { max-width: 95ch; }
+        </style>
 ---
 
 ::: callout-note
@@ -13,8 +23,7 @@ editor: visual
 
 ## Publications
 
--   Xianling Long\*, **Zhiqiang Wang**. From heat to high-tech: How innovation responds to climate change. *Journal of Development Economics*, 2025: 103525.\
-    [Link](https://www.sciencedirect.com/science/article/pii/S0304387825000768) \| [中文介绍](https://mp.weixin.qq.com/s/68jwuurFhctYJFucG1JmvA) \| [英文介绍](https://voxdev.org/topic/energy-environment/heat-high-tech-how-innovation-responds-climate-change)\
+-   Xianling Long\*, **Zhiqiang Wang**. From heat to high-tech: How innovation responds to climate change. *Journal of Development Economics*, 2025: 103525. [Link](https://www.sciencedirect.com/science/article/pii/S0304387825000768) \| [中文介绍](https://mp.weixin.qq.com/s/68jwuurFhctYJFucG1JmvA) \| [英文介绍](https://voxdev.org/topic/energy-environment/heat-high-tech-how-innovation-responds-climate-change)
 
     ::: {style="margin-top:-0.2em;"}
     :::
@@ -66,8 +75,7 @@ editor: visual
 
     </details>
 
--   **Zhiqiang Wang**, Xianling Long\*. The health effects of genetically modified crops. *Journal of Development Economics*, 2026: 103930.\
-    [Link](https://www.sciencedirect.com/science/article/pii/S0304387826002130)\
+-   **Zhiqiang Wang**, Xianling Long\*. The health effects of genetically modified crops. *Journal of Development Economics*, 2026: 103930. [Link](https://www.sciencedirect.com/science/article/pii/S0304387826002130)
 
     ::: {style="margin-top:-0.2em;"}
     :::
